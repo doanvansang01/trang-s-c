@@ -1,0 +1,6 @@
+{
+  "name": "OTDQ Diamond Jewelry",
+  "description": "Trang sức kim cương thiên nhiên, kim cương nuôi cấy và nhẫn cưới thiết kế cao cấp — https://otdqdiamondjewelry.com/",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
